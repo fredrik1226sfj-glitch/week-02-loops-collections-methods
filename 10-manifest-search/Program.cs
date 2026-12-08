@@ -6,5 +6,15 @@ Console.WriteLine(ContainsItem(manifest, "WRENCH"));
 static bool ContainsItem(List<string> items, string search)
 {
     // TODO: Søk med løkke.
-    return false;
+
+    bool found = false;
+    
+    foreach (var item in items)
+    {
+        if (item != search) continue;
+        found = true;
+        break;
+    }
+    
+    return found;
 }
